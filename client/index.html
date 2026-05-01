@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">🛍 ShopEase</div>
+
+  <input type="text" id="search" placeholder="Search products..." onkeyup="searchProducts()">
+
+  <div class="cart">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- Category Bar -->
+<div class="categories">
+  <button onclick="filterCategory('all')">All</button>
+  <button onclick="filterCategory('electronics')">Electronics</button>
+  <button onclick="filterCategory('fashion')">Fashion</button>
+</div>
+
+<h2>Products</h2>
+<div id="products"></div>
+
+<h2>Recommended</h2>
+<div id="recommendations"></div>
+
+<h2>Cart</h2>
+<ul id="cart"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
